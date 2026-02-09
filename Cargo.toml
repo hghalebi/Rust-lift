@@ -40,7 +40,7 @@ zip = "0.6"       # Stable standard
 walkdir = "2.4"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
-which = "6.0"     # For pre-flight dependency checks
+which = "8.0"     # For pre-flight dependency checks
 openssl = { version = "0.10", features = ["vendored"] }
 derive_more = { version = "2.1.1", features = ["full"] }
 nutype = "0.6.2"
