@@ -1,0 +1,9 @@
+[book]
+authors = ["Hamze Ghalebi"]
+language = "en"
+src = "src"
+title = "Rustlift Documentation"
+
+[output.html]
+git-repository-url = "https://github.com/hghalebi/rustlift"
+edit-url-template = "https://github.com/hghalebi/rustlift/edit/main/src/{path}"

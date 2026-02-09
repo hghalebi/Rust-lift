@@ -1,0 +1,12 @@
+[package]
+name = "app-state"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+
+[[bin]]
+name = "app-state"
+path = "src/main.rs"

@@ -1,0 +1,55 @@
+[package]
+name = "rustlift"
+version = "2.0.2"
+edition = "2021"
+description = "A typestate-driven deployment agent for Azure Web Apps"
+license = "LicenseRef-Rustlift-NC-1.0"
+repository = "https://github.com/hghalebi/rustlift"
+authors = ["Hamze Ghalebi"]
+keywords = ["azure", "deployment", "typestate", "axum", "devops"]
+categories = ["command-line-utilities", "web-programming"]
+readme = "README.md"
+documentation = "https://docs.rs/rustlift"
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[dependencies]
+# Async Runtime
+tokio = { version = "1", features = ["full", "process"] }
+
+# Strict Error Handling (The Backbone)
+thiserror = "1.0"
+
+# Resilience (Retry Strategies)
+backoff = { version = "0.4", features = ["tokio"] }
+
+# Azure Control Plane
+azure_core = "0.21"
+azure_identity = "0.21"
+azure_mgmt_resources = "0.21"
+azure_mgmt_web = "0.21"
+
+# Web Framework
+axum = "0.7"
+
+# Utilities
+reqwest = "0.11"
+zip = "0.6"       # Stable standard
+walkdir = "2.4"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+which = "6.0"     # For pre-flight dependency checks
+openssl = { version = "0.10", features = ["vendored"] }
+derive_more = { version = "2.1.1", features = ["full"] }
+nutype = "0.6.2"
+clap = { version = "4.5.57", features = ["derive", "env"] }
+anyhow = "1.0.101"
+toml = "0.9.11"
+serde = { version = "1.0.228", features = ["derive"] }
+
+[dev-dependencies]
+reqwest = { version = "0.11", features = ["json"] }
+tempfile = "3.24.0"
+uuid = { version = "1.20.0", features = ["v4"] }

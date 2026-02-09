@@ -1,0 +1,17 @@
+/target
+*.zip
+/logs
+/logs_retry
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+book/
+blog-post.md
+task.md
+walkthrough.md
+workflows/

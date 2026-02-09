@@ -1,0 +1,9 @@
+[workspace]
+
+allow_dirty = false
+repo_url = "https://github.com/hghalebi/rustlift"
+
+[[package]]
+name = "rustlift"
+git_release_enable = true
+git_tag_enable = true

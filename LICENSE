@@ -1,0 +1,88 @@
+Rustlift Non-Commercial License v1.0
+=====================================
+
+Copyright (c) 2026 Hamze Ghalebi. All rights reserved.
+
+TERMS AND CONDITIONS
+--------------------
+
+1. DEFINITIONS
+
+   "Software" means the Rustlift source code, documentation, and any
+   associated files distributed under this licence.
+
+   "Non-Commercial Use" means personal learning, academic research,
+   hobby projects, source-available contributions, and any activity that
+   does not generate revenue or provide a commercial advantage.
+
+   "Commercial Use" means any use where the Software, or a derivative
+   of it, is used in a product or service that generates revenue,
+   supports internal business operations, or provides a competitive
+   advantage — regardless of whether the Software is distributed.
+
+2. GRANT OF RIGHTS (NON-COMMERCIAL)
+
+   Permission is hereby granted, free of charge, to any person
+   obtaining a copy of this Software, to use, copy, modify, and
+   distribute the Software for Non-Commercial Use, subject to the
+   following conditions:
+
+   a) This licence notice and copyright shall be included in all
+      copies or substantial portions of the Software.
+
+   b) Any derivative work must carry prominent notice that it has
+      been modified, and must be distributed under this same licence.
+
+   c) You may not use the name "Rustlift" or the names of its
+      contributors to endorse or promote derivative works without
+      prior written permission.
+
+3. COMMERCIAL USE REQUIRES A SEPARATE LICENCE
+
+   Commercial Use of this Software requires a separate, paid licence
+   agreement. To enquire about commercial licensing, or to learn about
+   the Enterprise Edition (which includes additional features, SLA
+   guarantees, and priority support), please contact:
+
+       licensing@rustlift.dev
+
+   Using this Software commercially without a valid commercial licence
+   is a violation of this agreement.
+
+4. ENTERPRISE EDITION
+
+   An Enterprise Edition of this Software exists and is distributed
+   under a separate, proprietary licence. The Enterprise Edition
+   includes features not available in this source-available version,
+   including (but not limited to):
+
+   - Multi-region deployment orchestration
+   - Role-based access control for deployment pipelines
+   - Audit logging and compliance reporting
+   - Dedicated support and SLA guarantees
+
+   The Enterprise Edition is NOT covered by this licence.
+
+5. CONTRIBUTIONS
+
+   By submitting a pull request or patch to this project, you agree
+   to licence your contribution under this same licence and grant the
+   copyright holder a perpetual, irrevocable, royalty-free right to
+   use your contribution in the Enterprise Edition.
+
+6. DISCLAIMER OF WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+   HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+   OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+
+   This licence terminates automatically if you violate any of its
+   terms. Upon termination, you must destroy all copies of the
+   Software in your possession.
