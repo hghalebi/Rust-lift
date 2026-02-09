@@ -27,7 +27,7 @@ backoff = { version = "0.4", features = ["tokio"] }
 
 # Azure Control Plane
 azure_core = "0.21"
-azure_identity = "0.21"
+azure_identity = "0.31"
 azure_mgmt_resources = "0.21"
 azure_mgmt_web = "0.21"
 
