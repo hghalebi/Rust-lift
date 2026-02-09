@@ -36,7 +36,7 @@ axum = "0.7"
 
 # Utilities
 reqwest = "0.11"
-zip = "0.6"       # Stable standard
+zip = "7.4"       # Stable standard
 walkdir = "2.4"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
