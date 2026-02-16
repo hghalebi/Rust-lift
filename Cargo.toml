@@ -44,7 +44,7 @@ which = "6.0"     # For pre-flight dependency checks
 openssl = { version = "0.10", features = ["vendored"] }
 derive_more = { version = "2.1.1", features = ["full"] }
 nutype = "0.6.2"
-clap = { version = "4.5.57", features = ["derive", "env"] }
+clap = { version = "4.5.58", features = ["derive", "env"] }
 anyhow = "1.0.101"
 toml = "0.9.11"
 serde = { version = "1.0.228", features = ["derive"] }
