@@ -51,5 +51,5 @@ serde = { version = "1.0.228", features = ["derive"] }
 
 [dev-dependencies]
 reqwest = { version = "0.11", features = ["json"] }
-tempfile = "3.24.0"
+tempfile = "3.25.0"
 uuid = { version = "1.20.0", features = ["v4"] }
